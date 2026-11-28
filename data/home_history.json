@@ -18295,5 +18295,14 @@
   "wind_mph": 2.2,
   "gust_mph": 4.0,
   "wdir": 16.0
+ },
+ {
+  "time": "2026-11-28T12:50:00Z",
+  "temp_f": 55.8,
+  "dewp_f": 44.4,
+  "humidity_pct": 66.0,
+  "wind_mph": 2.9,
+  "gust_mph": 4.7,
+  "wdir": 20.0
  }
 ]
