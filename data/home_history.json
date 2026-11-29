@@ -18520,5 +18520,113 @@
   "wind_mph": 4.0,
   "gust_mph": 11.9,
   "wdir": 185.0
+ },
+ {
+  "time": "2026-11-29T14:55:00Z",
+  "temp_f": 62.4,
+  "dewp_f": 56.5,
+  "humidity_pct": 81.0,
+  "wind_mph": 3.8,
+  "gust_mph": 7.4,
+  "wdir": 172.0
+ },
+ {
+  "time": "2026-11-29T15:00:00Z",
+  "temp_f": 62.4,
+  "dewp_f": 56.6,
+  "humidity_pct": 81.0,
+  "wind_mph": 3.9,
+  "gust_mph": 10.5,
+  "wdir": 178.0
+ },
+ {
+  "time": "2026-11-29T15:05:00Z",
+  "temp_f": 62.4,
+  "dewp_f": 56.8,
+  "humidity_pct": 82.0,
+  "wind_mph": 5.4,
+  "gust_mph": 11.0,
+  "wdir": 186.0
+ },
+ {
+  "time": "2026-11-29T15:10:00Z",
+  "temp_f": 62.4,
+  "dewp_f": 57.0,
+  "humidity_pct": 83.0,
+  "wind_mph": 4.6,
+  "gust_mph": 10.7,
+  "wdir": 203.0
+ },
+ {
+  "time": "2026-11-29T15:15:00Z",
+  "temp_f": 62.4,
+  "dewp_f": 57.3,
+  "humidity_pct": 84.0,
+  "wind_mph": 5.1,
+  "gust_mph": 12.3,
+  "wdir": 175.0
+ },
+ {
+  "time": "2026-11-29T15:20:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 57.5,
+  "humidity_pct": 85.0,
+  "wind_mph": 6.0,
+  "gust_mph": 8.1,
+  "wdir": 188.0
+ },
+ {
+  "time": "2026-11-29T15:25:00Z",
+  "temp_f": 61.9,
+  "dewp_f": 57.4,
+  "humidity_pct": 85.0,
+  "wind_mph": 4.6,
+  "gust_mph": 9.4,
+  "wdir": 180.0
+ },
+ {
+  "time": "2026-11-29T15:30:00Z",
+  "temp_f": 61.9,
+  "dewp_f": 58.0,
+  "humidity_pct": 87.0,
+  "wind_mph": 5.1,
+  "gust_mph": 9.4,
+  "wdir": 167.0
+ },
+ {
+  "time": "2026-11-29T15:35:00Z",
+  "temp_f": 61.4,
+  "dewp_f": 57.9,
+  "humidity_pct": 88.0,
+  "wind_mph": 5.2,
+  "gust_mph": 9.8,
+  "wdir": 160.0
+ },
+ {
+  "time": "2026-11-29T15:40:00Z",
+  "temp_f": 61.2,
+  "dewp_f": 57.9,
+  "humidity_pct": 89.0,
+  "wind_mph": 3.9,
+  "gust_mph": 6.7,
+  "wdir": 131.0
+ },
+ {
+  "time": "2026-11-29T15:45:00Z",
+  "temp_f": 60.9,
+  "dewp_f": 57.6,
+  "humidity_pct": 89.0,
+  "wind_mph": 4.5,
+  "gust_mph": 6.9,
+  "wdir": 139.0
+ },
+ {
+  "time": "2026-11-29T15:50:00Z",
+  "temp_f": 60.8,
+  "dewp_f": 57.5,
+  "humidity_pct": 89.0,
+  "wind_mph": 4.4,
+  "gust_mph": 6.9,
+  "wdir": 152.0
  }
 ]
