@@ -19276,5 +19276,122 @@
   "wind_mph": 9.7,
   "gust_mph": 16.1,
   "wdir": 183.0
+ },
+ {
+  "time": "2026-11-29T21:55:00Z",
+  "temp_f": 64.5,
+  "dewp_f": 60.7,
+  "humidity_pct": 87.0,
+  "wind_mph": 5.4,
+  "gust_mph": 14.5,
+  "wdir": 204.0
+ },
+ {
+  "time": "2026-11-29T22:00:00Z",
+  "temp_f": 64.3,
+  "dewp_f": 60.5,
+  "humidity_pct": 87.0,
+  "wind_mph": 7.9,
+  "gust_mph": 13.9,
+  "wdir": 186.0
+ },
+ {
+  "time": "2026-11-29T22:05:00Z",
+  "temp_f": 64.0,
+  "dewp_f": 60.3,
+  "humidity_pct": 88.0,
+  "wind_mph": 6.5,
+  "gust_mph": 14.1,
+  "wdir": 204.0
+ },
+ {
+  "time": "2026-11-29T22:10:00Z",
+  "temp_f": 64.2,
+  "dewp_f": 60.6,
+  "humidity_pct": 88.0,
+  "wind_mph": 5.5,
+  "gust_mph": 14.3,
+  "wdir": 201.0
+ },
+ {
+  "time": "2026-11-29T22:15:00Z",
+  "temp_f": 64.2,
+  "dewp_f": 60.6,
+  "humidity_pct": 88.0,
+  "wind_mph": 7.9,
+  "gust_mph": 16.6,
+  "wdir": 194.0
+ },
+ {
+  "time": "2026-11-29T22:20:00Z",
+  "temp_f": 64.4,
+  "dewp_f": 60.6,
+  "humidity_pct": 87.0,
+  "wind_mph": 6.9,
+  "gust_mph": 19.9,
+  "wdir": 184.0
+ },
+ {
+  "time": "2026-11-29T22:25:00Z",
+  "temp_f": 64.4,
+  "dewp_f": 60.4,
+  "humidity_pct": 87.0,
+  "wind_mph": 8.8,
+  "gust_mph": 15.9,
+  "wdir": 178.0
+ },
+ {
+  "time": "2026-11-29T22:30:00Z",
+  "temp_f": 64.6,
+  "dewp_f": 60.6,
+  "humidity_pct": 87.0,
+  "wind_mph": 7.8,
+  "gust_mph": 17.4,
+  "wdir": 200.0
+ },
+ {
+  "time": "2026-11-29T22:35:00Z",
+  "temp_f": 64.6,
+  "dewp_f": 60.5,
+  "humidity_pct": 87.0,
+  "wind_mph": 7.1,
+  "gust_mph": 19.2,
+  "wdir": 199.0
+ },
+ {
+  "time": "2026-11-29T22:40:00Z",
+  "temp_f": 64.8,
+  "dewp_f": 60.8,
+  "humidity_pct": 87.0,
+  "wind_mph": 8.8,
+  "gust_mph": 19.5,
+  "wdir": 184.0
+ },
+ {
+  "time": "2026-11-29T22:45:00Z",
+  "temp_f": 64.9,
+  "dewp_f": 60.8,
+  "humidity_pct": 87.0,
+  "wind_mph": 8.9,
+  "gust_mph": 20.4,
+  "wdir": 216.0
+ },
+ {
+  "time": "2026-11-29T22:50:00Z",
+  "temp_f": 64.9,
+  "dewp_f": 60.7,
+  "humidity_pct": 87.0,
+  "wind_mph": 8.1,
+  "gust_mph": 15.7,
+  "wdir": 225.0
+ },
+ {
+  "time": "2026-11-29T22:55:00Z",
+  "temp_f": 64.8,
+  "dewp_f": 60.8,
+  "humidity_pct": 87.0,
+  "wind_mph": 5.2,
+  "gust_mph": 17.4,
+  "wdir": 210.0
  }
 ]
