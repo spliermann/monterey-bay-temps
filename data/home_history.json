@@ -18088,5 +18088,113 @@
   "wind_mph": 3.5,
   "gust_mph": 6.5,
   "wdir": 234.0
+ },
+ {
+  "time": "2026-11-29T10:55:00Z",
+  "temp_f": 60.8,
+  "dewp_f": 55.5,
+  "humidity_pct": 83.0,
+  "wind_mph": 3.0,
+  "gust_mph": 6.7,
+  "wdir": 225.0
+ },
+ {
+  "time": "2026-11-29T11:00:00Z",
+  "temp_f": 60.8,
+  "dewp_f": 55.2,
+  "humidity_pct": 82.0,
+  "wind_mph": 3.7,
+  "gust_mph": 6.3,
+  "wdir": 222.0
+ },
+ {
+  "time": "2026-11-29T11:05:00Z",
+  "temp_f": 60.8,
+  "dewp_f": 54.9,
+  "humidity_pct": 81.0,
+  "wind_mph": 3.4,
+  "gust_mph": 5.4,
+  "wdir": 224.0
+ },
+ {
+  "time": "2026-11-29T11:10:00Z",
+  "temp_f": 61.0,
+  "dewp_f": 55.1,
+  "humidity_pct": 81.0,
+  "wind_mph": 4.9,
+  "gust_mph": 8.9,
+  "wdir": 214.0
+ },
+ {
+  "time": "2026-11-29T11:15:00Z",
+  "temp_f": 61.1,
+  "dewp_f": 55.6,
+  "humidity_pct": 82.0,
+  "wind_mph": 4.1,
+  "gust_mph": 7.6,
+  "wdir": 222.0
+ },
+ {
+  "time": "2026-11-29T11:20:00Z",
+  "temp_f": 61.2,
+  "dewp_f": 55.7,
+  "humidity_pct": 82.0,
+  "wind_mph": 4.2,
+  "gust_mph": 7.4,
+  "wdir": 232.0
+ },
+ {
+  "time": "2026-11-29T11:25:00Z",
+  "temp_f": 61.2,
+  "dewp_f": 55.7,
+  "humidity_pct": 82.0,
+  "wind_mph": 4.6,
+  "gust_mph": 8.3,
+  "wdir": 239.0
+ },
+ {
+  "time": "2026-11-29T11:30:00Z",
+  "temp_f": 61.2,
+  "dewp_f": 55.8,
+  "humidity_pct": 82.0,
+  "wind_mph": 3.7,
+  "gust_mph": 6.0,
+  "wdir": 223.0
+ },
+ {
+  "time": "2026-11-29T11:35:00Z",
+  "temp_f": 61.2,
+  "dewp_f": 55.8,
+  "humidity_pct": 82.0,
+  "wind_mph": 4.3,
+  "gust_mph": 8.1,
+  "wdir": 224.0
+ },
+ {
+  "time": "2026-11-29T11:40:00Z",
+  "temp_f": 61.2,
+  "dewp_f": 55.3,
+  "humidity_pct": 81.0,
+  "wind_mph": 4.2,
+  "gust_mph": 8.5,
+  "wdir": 221.0
+ },
+ {
+  "time": "2026-11-29T11:45:00Z",
+  "temp_f": 61.3,
+  "dewp_f": 55.3,
+  "humidity_pct": 81.0,
+  "wind_mph": 4.9,
+  "gust_mph": 8.7,
+  "wdir": 226.0
+ },
+ {
+  "time": "2026-11-29T11:50:00Z",
+  "temp_f": 61.3,
+  "dewp_f": 55.1,
+  "humidity_pct": 80.0,
+  "wind_mph": 4.3,
+  "gust_mph": 8.5,
+  "wdir": 216.0
  }
 ]
