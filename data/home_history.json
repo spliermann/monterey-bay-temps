@@ -18844,5 +18844,113 @@
   "wind_mph": 2.4,
   "gust_mph": 4.5,
   "wdir": 130.0
+ },
+ {
+  "time": "2026-11-30T17:55:00Z",
+  "temp_f": 60.0,
+  "dewp_f": 56.0,
+  "humidity_pct": 87.0,
+  "wind_mph": 3.6,
+  "gust_mph": 6.0,
+  "wdir": 123.0
+ },
+ {
+  "time": "2026-11-30T18:00:00Z",
+  "temp_f": 60.4,
+  "dewp_f": 56.2,
+  "humidity_pct": 86.0,
+  "wind_mph": 5.9,
+  "gust_mph": 11.2,
+  "wdir": 143.0
+ },
+ {
+  "time": "2026-11-30T18:05:00Z",
+  "temp_f": 60.6,
+  "dewp_f": 56.2,
+  "humidity_pct": 85.0,
+  "wind_mph": 4.8,
+  "gust_mph": 11.2,
+  "wdir": 118.0
+ },
+ {
+  "time": "2026-11-30T18:10:00Z",
+  "temp_f": 60.8,
+  "dewp_f": 56.0,
+  "humidity_pct": 85.0,
+  "wind_mph": 4.4,
+  "gust_mph": 8.1,
+  "wdir": 98.0
+ },
+ {
+  "time": "2026-11-30T18:15:00Z",
+  "temp_f": 61.2,
+  "dewp_f": 56.4,
+  "humidity_pct": 84.0,
+  "wind_mph": 4.2,
+  "gust_mph": 8.9,
+  "wdir": 123.0
+ },
+ {
+  "time": "2026-11-30T18:20:00Z",
+  "temp_f": 61.4,
+  "dewp_f": 56.5,
+  "humidity_pct": 84.0,
+  "wind_mph": 7.5,
+  "gust_mph": 13.2,
+  "wdir": 129.0
+ },
+ {
+  "time": "2026-11-30T18:25:00Z",
+  "temp_f": 61.3,
+  "dewp_f": 57.1,
+  "humidity_pct": 86.0,
+  "wind_mph": 6.8,
+  "gust_mph": 15.7,
+  "wdir": 131.0
+ },
+ {
+  "time": "2026-11-30T18:30:00Z",
+  "temp_f": 60.3,
+  "dewp_f": 56.8,
+  "humidity_pct": 88.0,
+  "wind_mph": 8.9,
+  "gust_mph": 15.7,
+  "wdir": 141.0
+ },
+ {
+  "time": "2026-11-30T18:35:00Z",
+  "temp_f": 59.9,
+  "dewp_f": 57.1,
+  "humidity_pct": 90.0,
+  "wind_mph": 8.9,
+  "gust_mph": 16.6,
+  "wdir": 154.0
+ },
+ {
+  "time": "2026-11-30T18:40:00Z",
+  "temp_f": 59.6,
+  "dewp_f": 57.3,
+  "humidity_pct": 92.0,
+  "wind_mph": 6.5,
+  "gust_mph": 15.4,
+  "wdir": 144.0
+ },
+ {
+  "time": "2026-11-30T18:45:00Z",
+  "temp_f": 59.7,
+  "dewp_f": 57.1,
+  "humidity_pct": 91.0,
+  "wind_mph": 7.7,
+  "gust_mph": 14.5,
+  "wdir": 141.0
+ },
+ {
+  "time": "2026-11-30T18:50:00Z",
+  "temp_f": 59.5,
+  "dewp_f": 56.3,
+  "humidity_pct": 89.0,
+  "wind_mph": 6.3,
+  "gust_mph": 12.8,
+  "wdir": 131.0
  }
 ]
