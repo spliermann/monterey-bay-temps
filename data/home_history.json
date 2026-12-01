@@ -19060,5 +19060,113 @@
   "wind_mph": 5.6,
   "gust_mph": 10.7,
   "wdir": 6.0
+ },
+ {
+  "time": "2026-12-01T19:55:00Z",
+  "temp_f": 62.8,
+  "dewp_f": 52.5,
+  "humidity_pct": 69.0,
+  "wind_mph": 4.5,
+  "gust_mph": 10.5,
+  "wdir": 344.0
+ },
+ {
+  "time": "2026-12-01T20:00:00Z",
+  "temp_f": 63.1,
+  "dewp_f": 52.3,
+  "humidity_pct": 68.0,
+  "wind_mph": 4.7,
+  "gust_mph": 10.3,
+  "wdir": 357.0
+ },
+ {
+  "time": "2026-12-01T20:05:00Z",
+  "temp_f": 63.0,
+  "dewp_f": 52.7,
+  "humidity_pct": 69.0,
+  "wind_mph": 3.4,
+  "gust_mph": 7.6,
+  "wdir": 359.0
+ },
+ {
+  "time": "2026-12-01T20:10:00Z",
+  "temp_f": 63.5,
+  "dewp_f": 53.0,
+  "humidity_pct": 69.0,
+  "wind_mph": 3.7,
+  "gust_mph": 8.3,
+  "wdir": 356.0
+ },
+ {
+  "time": "2026-12-01T20:15:00Z",
+  "temp_f": 62.9,
+  "dewp_f": 52.1,
+  "humidity_pct": 68.0,
+  "wind_mph": 5.4,
+  "gust_mph": 9.8,
+  "wdir": 349.0
+ },
+ {
+  "time": "2026-12-01T20:20:00Z",
+  "temp_f": 62.4,
+  "dewp_f": 51.7,
+  "humidity_pct": 68.0,
+  "wind_mph": 6.4,
+  "gust_mph": 9.6,
+  "wdir": 329.0
+ },
+ {
+  "time": "2026-12-01T20:25:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 51.4,
+  "humidity_pct": 68.0,
+  "wind_mph": 4.0,
+  "gust_mph": 10.5,
+  "wdir": 347.0
+ },
+ {
+  "time": "2026-12-01T20:30:00Z",
+  "temp_f": 62.7,
+  "dewp_f": 51.8,
+  "humidity_pct": 68.0,
+  "wind_mph": 3.9,
+  "gust_mph": 12.1,
+  "wdir": 347.0
+ },
+ {
+  "time": "2026-12-01T20:35:00Z",
+  "temp_f": 62.8,
+  "dewp_f": 51.7,
+  "humidity_pct": 67.0,
+  "wind_mph": 4.4,
+  "gust_mph": 12.1,
+  "wdir": 335.0
+ },
+ {
+  "time": "2026-12-01T20:40:00Z",
+  "temp_f": 63.4,
+  "dewp_f": 52.1,
+  "humidity_pct": 67.0,
+  "wind_mph": 4.0,
+  "gust_mph": 9.8,
+  "wdir": 332.0
+ },
+ {
+  "time": "2026-12-01T20:45:00Z",
+  "temp_f": 63.8,
+  "dewp_f": 52.0,
+  "humidity_pct": 65.0,
+  "wind_mph": 6.3,
+  "gust_mph": 11.6,
+  "wdir": 352.0
+ },
+ {
+  "time": "2026-12-01T20:50:00Z",
+  "temp_f": 63.0,
+  "dewp_f": 51.6,
+  "humidity_pct": 66.0,
+  "wind_mph": 5.5,
+  "gust_mph": 11.0,
+  "wdir": 356.0
  }
 ]
