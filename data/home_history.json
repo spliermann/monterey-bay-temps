@@ -19699,5 +19699,14 @@
   "wind_mph": 0.3,
   "gust_mph": 1.6,
   "wdir": 338.0
+ },
+ {
+  "time": "2026-12-01T01:50:00Z",
+  "temp_f": 57.9,
+  "dewp_f": 55.8,
+  "humidity_pct": 93.0,
+  "wind_mph": 0.0,
+  "gust_mph": 1.6,
+  "wdir": 253.0
  }
 ]
