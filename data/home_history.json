@@ -19168,5 +19168,113 @@
   "wind_mph": 5.5,
   "gust_mph": 11.0,
   "wdir": 356.0
+ },
+ {
+  "time": "2026-12-01T20:55:00Z",
+  "temp_f": 62.2,
+  "dewp_f": 51.9,
+  "humidity_pct": 69.0,
+  "wind_mph": 3.9,
+  "gust_mph": 8.1,
+  "wdir": 354.0
+ },
+ {
+  "time": "2026-12-01T21:00:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 52.0,
+  "humidity_pct": 69.0,
+  "wind_mph": 2.6,
+  "gust_mph": 7.6,
+  "wdir": 318.0
+ },
+ {
+  "time": "2026-12-01T21:05:00Z",
+  "temp_f": 62.3,
+  "dewp_f": 52.4,
+  "humidity_pct": 70.0,
+  "wind_mph": 4.5,
+  "gust_mph": 8.3,
+  "wdir": 334.0
+ },
+ {
+  "time": "2026-12-01T21:10:00Z",
+  "temp_f": 62.2,
+  "dewp_f": 52.4,
+  "humidity_pct": 70.0,
+  "wind_mph": 5.3,
+  "gust_mph": 8.9,
+  "wdir": 327.0
+ },
+ {
+  "time": "2026-12-01T21:15:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 52.3,
+  "humidity_pct": 70.0,
+  "wind_mph": 4.7,
+  "gust_mph": 10.3,
+  "wdir": 355.0
+ },
+ {
+  "time": "2026-12-01T21:20:00Z",
+  "temp_f": 62.4,
+  "dewp_f": 52.0,
+  "humidity_pct": 69.0,
+  "wind_mph": 4.8,
+  "gust_mph": 12.1,
+  "wdir": 341.0
+ },
+ {
+  "time": "2026-12-01T21:25:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 51.9,
+  "humidity_pct": 69.0,
+  "wind_mph": 4.7,
+  "gust_mph": 9.8,
+  "wdir": 11.0
+ },
+ {
+  "time": "2026-12-01T21:30:00Z",
+  "temp_f": 61.7,
+  "dewp_f": 51.9,
+  "humidity_pct": 70.0,
+  "wind_mph": 5.8,
+  "gust_mph": 10.3,
+  "wdir": 318.0
+ },
+ {
+  "time": "2026-12-01T21:35:00Z",
+  "temp_f": 61.9,
+  "dewp_f": 52.0,
+  "humidity_pct": 70.0,
+  "wind_mph": 5.9,
+  "gust_mph": 9.6,
+  "wdir": 8.0
+ },
+ {
+  "time": "2026-12-01T21:40:00Z",
+  "temp_f": 61.5,
+  "dewp_f": 51.6,
+  "humidity_pct": 70.0,
+  "wind_mph": 5.0,
+  "gust_mph": 12.8,
+  "wdir": 353.0
+ },
+ {
+  "time": "2026-12-01T21:45:00Z",
+  "temp_f": 61.4,
+  "dewp_f": 51.6,
+  "humidity_pct": 70.0,
+  "wind_mph": 3.6,
+  "gust_mph": 11.0,
+  "wdir": 6.0
+ },
+ {
+  "time": "2026-12-01T21:50:00Z",
+  "temp_f": 61.6,
+  "dewp_f": 51.6,
+  "humidity_pct": 70.0,
+  "wind_mph": 2.7,
+  "gust_mph": 8.3,
+  "wdir": 311.0
  }
 ]
