@@ -5,14 +5,14 @@
   "temp_c": 12.9,
   "dewp_c": 12.7,
   "humidity_pct": 99.0,
-  "wdir": 28.0,
-  "wspd_kt": 2.5,
-  "obs_time": "2026-12-01T08:59:57Z",
-  "temp_c_24h": 15.7,
-  "obs_time_24h": "2026-11-30T09:00:00Z",
+  "wdir": 236.0,
+  "wspd_kt": 1.0,
+  "obs_time": "2026-12-01T10:00:17Z",
+  "temp_c_24h": 15.5,
+  "obs_time_24h": "2026-11-30T10:00:00Z",
   "today_high_c": 13.0,
   "today_high_time": "2026-12-01T08:45:00Z",
-  "today_low_c": 12.9,
-  "today_low_time": "2026-12-01T08:50:00Z"
+  "today_low_c": 12.8,
+  "today_low_time": "2026-12-01T09:50:00Z"
  }
 ]
