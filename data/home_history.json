@@ -19384,5 +19384,113 @@
   "wind_mph": 4.4,
   "gust_mph": 10.3,
   "wdir": 259.0
+ },
+ {
+  "time": "2026-12-02T22:55:00Z",
+  "temp_f": 66.2,
+  "dewp_f": 52.8,
+  "humidity_pct": 62.0,
+  "wind_mph": 5.2,
+  "gust_mph": 10.1,
+  "wdir": 257.0
+ },
+ {
+  "time": "2026-12-02T23:00:00Z",
+  "temp_f": 65.9,
+  "dewp_f": 52.5,
+  "humidity_pct": 62.0,
+  "wind_mph": 3.6,
+  "gust_mph": 12.8,
+  "wdir": 265.0
+ },
+ {
+  "time": "2026-12-02T23:05:00Z",
+  "temp_f": 65.5,
+  "dewp_f": 52.0,
+  "humidity_pct": 62.0,
+  "wind_mph": 4.8,
+  "gust_mph": 12.8,
+  "wdir": 276.0
+ },
+ {
+  "time": "2026-12-02T23:10:00Z",
+  "temp_f": 65.1,
+  "dewp_f": 52.1,
+  "humidity_pct": 63.0,
+  "wind_mph": 4.2,
+  "gust_mph": 12.1,
+  "wdir": 276.0
+ },
+ {
+  "time": "2026-12-02T23:15:00Z",
+  "temp_f": 65.3,
+  "dewp_f": 52.3,
+  "humidity_pct": 63.0,
+  "wind_mph": 3.6,
+  "gust_mph": 10.5,
+  "wdir": 256.0
+ },
+ {
+  "time": "2026-12-02T23:20:00Z",
+  "temp_f": 65.4,
+  "dewp_f": 52.5,
+  "humidity_pct": 63.0,
+  "wind_mph": 4.2,
+  "gust_mph": 6.7,
+  "wdir": 252.0
+ },
+ {
+  "time": "2026-12-02T23:25:00Z",
+  "temp_f": 65.2,
+  "dewp_f": 52.4,
+  "humidity_pct": 63.0,
+  "wind_mph": 4.9,
+  "gust_mph": 8.9,
+  "wdir": 263.0
+ },
+ {
+  "time": "2026-12-02T23:30:00Z",
+  "temp_f": 64.8,
+  "dewp_f": 52.4,
+  "humidity_pct": 64.0,
+  "wind_mph": 3.2,
+  "gust_mph": 10.5,
+  "wdir": 245.0
+ },
+ {
+  "time": "2026-12-02T23:35:00Z",
+  "temp_f": 64.9,
+  "dewp_f": 52.7,
+  "humidity_pct": 65.0,
+  "wind_mph": 2.7,
+  "gust_mph": 6.7,
+  "wdir": 275.0
+ },
+ {
+  "time": "2026-12-02T23:40:00Z",
+  "temp_f": 64.9,
+  "dewp_f": 52.4,
+  "humidity_pct": 64.0,
+  "wind_mph": 4.6,
+  "gust_mph": 7.4,
+  "wdir": 267.0
+ },
+ {
+  "time": "2026-12-02T23:45:00Z",
+  "temp_f": 64.4,
+  "dewp_f": 52.0,
+  "humidity_pct": 64.0,
+  "wind_mph": 3.5,
+  "gust_mph": 9.6,
+  "wdir": 269.0
+ },
+ {
+  "time": "2026-12-02T23:50:00Z",
+  "temp_f": 64.2,
+  "dewp_f": 52.1,
+  "humidity_pct": 65.0,
+  "wind_mph": 2.2,
+  "gust_mph": 7.6,
+  "wdir": 247.0
  }
 ]
