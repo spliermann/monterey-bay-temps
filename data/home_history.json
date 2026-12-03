@@ -19429,5 +19429,113 @@
   "wind_mph": 3.6,
   "gust_mph": 10.1,
   "wdir": 250.0
+ },
+ {
+  "time": "2026-12-03T19:55:00Z",
+  "temp_f": 56.6,
+  "dewp_f": 54.0,
+  "humidity_pct": 91.0,
+  "wind_mph": 4.2,
+  "gust_mph": 12.3,
+  "wdir": 265.0
+ },
+ {
+  "time": "2026-12-03T20:00:00Z",
+  "temp_f": 56.4,
+  "dewp_f": 53.5,
+  "humidity_pct": 90.0,
+  "wind_mph": 2.0,
+  "gust_mph": 6.3,
+  "wdir": 287.0
+ },
+ {
+  "time": "2026-12-03T20:05:00Z",
+  "temp_f": 56.3,
+  "dewp_f": 53.5,
+  "humidity_pct": 90.0,
+  "wind_mph": 3.8,
+  "gust_mph": 10.7,
+  "wdir": 258.0
+ },
+ {
+  "time": "2026-12-03T20:10:00Z",
+  "temp_f": 56.3,
+  "dewp_f": 53.2,
+  "humidity_pct": 89.0,
+  "wind_mph": 2.2,
+  "gust_mph": 6.9,
+  "wdir": 273.0
+ },
+ {
+  "time": "2026-12-03T20:15:00Z",
+  "temp_f": 56.3,
+  "dewp_f": 53.1,
+  "humidity_pct": 89.0,
+  "wind_mph": 2.9,
+  "gust_mph": 6.7,
+  "wdir": 289.0
+ },
+ {
+  "time": "2026-12-03T20:20:00Z",
+  "temp_f": 56.4,
+  "dewp_f": 53.2,
+  "humidity_pct": 89.0,
+  "wind_mph": 2.2,
+  "gust_mph": 7.6,
+  "wdir": 312.0
+ },
+ {
+  "time": "2026-12-03T20:25:00Z",
+  "temp_f": 56.6,
+  "dewp_f": 52.1,
+  "humidity_pct": 85.0,
+  "wind_mph": 4.9,
+  "gust_mph": 13.7,
+  "wdir": 317.0
+ },
+ {
+  "time": "2026-12-03T20:30:00Z",
+  "temp_f": 57.0,
+  "dewp_f": 52.1,
+  "humidity_pct": 84.0,
+  "wind_mph": 2.6,
+  "gust_mph": 6.3,
+  "wdir": 279.0
+ },
+ {
+  "time": "2026-12-03T20:35:00Z",
+  "temp_f": 57.6,
+  "dewp_f": 52.4,
+  "humidity_pct": 83.0,
+  "wind_mph": 4.5,
+  "gust_mph": 8.1,
+  "wdir": 300.0
+ },
+ {
+  "time": "2026-12-03T20:40:00Z",
+  "temp_f": 57.4,
+  "dewp_f": 51.1,
+  "humidity_pct": 80.0,
+  "wind_mph": 3.4,
+  "gust_mph": 8.9,
+  "wdir": 338.0
+ },
+ {
+  "time": "2026-12-03T20:45:00Z",
+  "temp_f": 57.6,
+  "dewp_f": 51.0,
+  "humidity_pct": 79.0,
+  "wind_mph": 4.7,
+  "gust_mph": 10.3,
+  "wdir": 306.0
+ },
+ {
+  "time": "2026-12-03T20:50:00Z",
+  "temp_f": 57.8,
+  "dewp_f": 51.3,
+  "humidity_pct": 79.0,
+  "wind_mph": 3.6,
+  "gust_mph": 8.1,
+  "wdir": 274.0
  }
 ]
