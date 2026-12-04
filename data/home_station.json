@@ -2,17 +2,17 @@
  {
   "icao": "HOME",
   "name": "Santa Cruz",
-  "temp_c": 8.9,
-  "dewp_c": 7.5,
-  "humidity_pct": 91.0,
-  "wdir": 297.0,
-  "wspd_kt": 2.1,
-  "obs_time": "2026-12-04T05:59:58Z",
-  "temp_c_24h": 11.2,
-  "obs_time_24h": "2026-12-03T06:00:00Z",
+  "temp_c": 10.0,
+  "dewp_c": 7.2,
+  "humidity_pct": 83.0,
+  "wdir": 320.0,
+  "wspd_kt": 5.2,
+  "obs_time": "2026-12-04T07:00:18Z",
+  "temp_c_24h": 11.0,
+  "obs_time_24h": "2026-12-03T07:00:00Z",
   "today_high_c": 15.0,
   "today_high_time": "2026-12-03T22:45:00Z",
   "today_low_c": 9.0,
-  "today_low_time": "2026-12-04T05:50:00Z"
+  "today_low_time": "2026-12-04T05:55:00Z"
  }
 ]
