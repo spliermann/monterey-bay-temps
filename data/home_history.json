@@ -19537,5 +19537,113 @@
   "wind_mph": 4.1,
   "gust_mph": 9.6,
   "wdir": 196.0
+ },
+ {
+  "time": "2026-12-08T20:55:00Z",
+  "temp_f": 59.6,
+  "dewp_f": 47.2,
+  "humidity_pct": 64.0,
+  "wind_mph": 5.5,
+  "gust_mph": 8.5,
+  "wdir": 204.0
+ },
+ {
+  "time": "2026-12-08T21:00:00Z",
+  "temp_f": 59.9,
+  "dewp_f": 47.3,
+  "humidity_pct": 63.0,
+  "wind_mph": 5.5,
+  "gust_mph": 8.7,
+  "wdir": 215.0
+ },
+ {
+  "time": "2026-12-08T21:05:00Z",
+  "temp_f": 59.9,
+  "dewp_f": 47.3,
+  "humidity_pct": 63.0,
+  "wind_mph": 4.5,
+  "gust_mph": 8.3,
+  "wdir": 213.0
+ },
+ {
+  "time": "2026-12-08T21:10:00Z",
+  "temp_f": 60.1,
+  "dewp_f": 47.7,
+  "humidity_pct": 63.0,
+  "wind_mph": 5.6,
+  "gust_mph": 9.8,
+  "wdir": 222.0
+ },
+ {
+  "time": "2026-12-08T21:15:00Z",
+  "temp_f": 60.4,
+  "dewp_f": 47.9,
+  "humidity_pct": 63.0,
+  "wind_mph": 6.4,
+  "gust_mph": 8.7,
+  "wdir": 215.0
+ },
+ {
+  "time": "2026-12-08T21:20:00Z",
+  "temp_f": 60.3,
+  "dewp_f": 48.3,
+  "humidity_pct": 65.0,
+  "wind_mph": 6.5,
+  "gust_mph": 9.2,
+  "wdir": 191.0
+ },
+ {
+  "time": "2026-12-08T21:25:00Z",
+  "temp_f": 59.8,
+  "dewp_f": 48.4,
+  "humidity_pct": 66.0,
+  "wind_mph": 6.2,
+  "gust_mph": 10.1,
+  "wdir": 203.0
+ },
+ {
+  "time": "2026-12-08T21:30:00Z",
+  "temp_f": 59.9,
+  "dewp_f": 48.5,
+  "humidity_pct": 66.0,
+  "wind_mph": 5.1,
+  "gust_mph": 10.5,
+  "wdir": 186.0
+ },
+ {
+  "time": "2026-12-08T21:35:00Z",
+  "temp_f": 59.6,
+  "dewp_f": 48.5,
+  "humidity_pct": 67.0,
+  "wind_mph": 5.1,
+  "gust_mph": 9.2,
+  "wdir": 197.0
+ },
+ {
+  "time": "2026-12-08T21:40:00Z",
+  "temp_f": 59.7,
+  "dewp_f": 48.9,
+  "humidity_pct": 68.0,
+  "wind_mph": 5.7,
+  "gust_mph": 8.7,
+  "wdir": 190.0
+ },
+ {
+  "time": "2026-12-08T21:45:00Z",
+  "temp_f": 60.1,
+  "dewp_f": 49.3,
+  "humidity_pct": 67.0,
+  "wind_mph": 5.0,
+  "gust_mph": 7.8,
+  "wdir": 195.0
+ },
+ {
+  "time": "2026-12-08T21:50:00Z",
+  "temp_f": 60.4,
+  "dewp_f": 49.5,
+  "humidity_pct": 67.0,
+  "wind_mph": 6.3,
+  "gust_mph": 10.5,
+  "wdir": 226.0
  }
 ]
