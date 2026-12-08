@@ -18673,5 +18673,23 @@
   "wind_mph": 0.6,
   "gust_mph": 3.1,
   "wdir": 315.0
+ },
+ {
+  "time": "2026-12-08T12:55:00Z",
+  "temp_f": 39.2,
+  "dewp_f": 37.1,
+  "humidity_pct": 92.0,
+  "wind_mph": 0.3,
+  "gust_mph": 1.6,
+  "wdir": 308.0
+ },
+ {
+  "time": "2026-12-08T13:00:00Z",
+  "temp_f": 39.0,
+  "dewp_f": 37.0,
+  "humidity_pct": 92.0,
+  "wind_mph": 0.6,
+  "gust_mph": 2.0,
+  "wdir": 26.0
  }
 ]
