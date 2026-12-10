@@ -19537,5 +19537,113 @@
   "wind_mph": 4.3,
   "gust_mph": 8.5,
   "wdir": 210.0
+ },
+ {
+  "time": "2026-12-10T20:55:00Z",
+  "temp_f": 63.1,
+  "dewp_f": 54.1,
+  "humidity_pct": 72.0,
+  "wind_mph": 5.2,
+  "gust_mph": 7.4,
+  "wdir": 188.0
+ },
+ {
+  "time": "2026-12-10T21:00:00Z",
+  "temp_f": 63.1,
+  "dewp_f": 54.6,
+  "humidity_pct": 74.0,
+  "wind_mph": 4.5,
+  "gust_mph": 7.2,
+  "wdir": 207.0
+ },
+ {
+  "time": "2026-12-10T21:05:00Z",
+  "temp_f": 63.9,
+  "dewp_f": 55.4,
+  "humidity_pct": 74.0,
+  "wind_mph": 4.2,
+  "gust_mph": 8.5,
+  "wdir": 206.0
+ },
+ {
+  "time": "2026-12-10T21:10:00Z",
+  "temp_f": 64.6,
+  "dewp_f": 55.4,
+  "humidity_pct": 72.0,
+  "wind_mph": 3.4,
+  "gust_mph": 6.7,
+  "wdir": 245.0
+ },
+ {
+  "time": "2026-12-10T21:15:00Z",
+  "temp_f": 65.6,
+  "dewp_f": 54.8,
+  "humidity_pct": 68.0,
+  "wind_mph": 5.3,
+  "gust_mph": 13.2,
+  "wdir": 233.0
+ },
+ {
+  "time": "2026-12-10T21:20:00Z",
+  "temp_f": 64.8,
+  "dewp_f": 54.4,
+  "humidity_pct": 69.0,
+  "wind_mph": 3.6,
+  "gust_mph": 9.8,
+  "wdir": 243.0
+ },
+ {
+  "time": "2026-12-10T21:25:00Z",
+  "temp_f": 65.5,
+  "dewp_f": 55.1,
+  "humidity_pct": 69.0,
+  "wind_mph": 4.3,
+  "gust_mph": 7.4,
+  "wdir": 248.0
+ },
+ {
+  "time": "2026-12-10T21:30:00Z",
+  "temp_f": 65.8,
+  "dewp_f": 54.9,
+  "humidity_pct": 68.0,
+  "wind_mph": 4.4,
+  "gust_mph": 8.9,
+  "wdir": 228.0
+ },
+ {
+  "time": "2026-12-10T21:35:00Z",
+  "temp_f": 66.0,
+  "dewp_f": 54.4,
+  "humidity_pct": 66.0,
+  "wind_mph": 5.1,
+  "gust_mph": 13.0,
+  "wdir": 239.0
+ },
+ {
+  "time": "2026-12-10T21:40:00Z",
+  "temp_f": 66.3,
+  "dewp_f": 53.8,
+  "humidity_pct": 64.0,
+  "wind_mph": 3.3,
+  "gust_mph": 13.0,
+  "wdir": 257.0
+ },
+ {
+  "time": "2026-12-10T21:45:00Z",
+  "temp_f": 67.2,
+  "dewp_f": 54.5,
+  "humidity_pct": 64.0,
+  "wind_mph": 3.4,
+  "gust_mph": 6.5,
+  "wdir": 243.0
+ },
+ {
+  "time": "2026-12-10T21:50:00Z",
+  "temp_f": 67.7,
+  "dewp_f": 54.5,
+  "humidity_pct": 63.0,
+  "wind_mph": 5.9,
+  "gust_mph": 11.6,
+  "wdir": 241.0
  }
 ]
