@@ -19429,5 +19429,113 @@
   "wind_mph": 5.6,
   "gust_mph": 12.5,
   "wdir": 20.0
+ },
+ {
+  "time": "2026-12-11T19:55:00Z",
+  "temp_f": 57.0,
+  "dewp_f": 37.7,
+  "humidity_pct": 48.0,
+  "wind_mph": 2.7,
+  "gust_mph": 10.5,
+  "wdir": 357.0
+ },
+ {
+  "time": "2026-12-11T20:00:00Z",
+  "temp_f": 57.5,
+  "dewp_f": 37.7,
+  "humidity_pct": 47.0,
+  "wind_mph": 6.1,
+  "gust_mph": 14.8,
+  "wdir": 17.0
+ },
+ {
+  "time": "2026-12-11T20:05:00Z",
+  "temp_f": 57.3,
+  "dewp_f": 37.0,
+  "humidity_pct": 46.0,
+  "wind_mph": 8.2,
+  "gust_mph": 13.2,
+  "wdir": 14.0
+ },
+ {
+  "time": "2026-12-11T20:10:00Z",
+  "temp_f": 57.3,
+  "dewp_f": 37.0,
+  "humidity_pct": 47.0,
+  "wind_mph": 4.1,
+  "gust_mph": 13.2,
+  "wdir": 14.0
+ },
+ {
+  "time": "2026-12-11T20:15:00Z",
+  "temp_f": 57.6,
+  "dewp_f": 36.8,
+  "humidity_pct": 46.0,
+  "wind_mph": 6.1,
+  "gust_mph": 13.2,
+  "wdir": 30.0
+ },
+ {
+  "time": "2026-12-11T20:20:00Z",
+  "temp_f": 57.6,
+  "dewp_f": 37.0,
+  "humidity_pct": 46.0,
+  "wind_mph": 6.5,
+  "gust_mph": 13.2,
+  "wdir": 30.0
+ },
+ {
+  "time": "2026-12-11T20:25:00Z",
+  "temp_f": 57.2,
+  "dewp_f": 36.8,
+  "humidity_pct": 46.0,
+  "wind_mph": 7.8,
+  "gust_mph": 13.4,
+  "wdir": 36.0
+ },
+ {
+  "time": "2026-12-11T20:30:00Z",
+  "temp_f": 57.2,
+  "dewp_f": 37.0,
+  "humidity_pct": 47.0,
+  "wind_mph": 5.6,
+  "gust_mph": 13.2,
+  "wdir": 19.0
+ },
+ {
+  "time": "2026-12-11T20:35:00Z",
+  "temp_f": 57.4,
+  "dewp_f": 37.1,
+  "humidity_pct": 46.0,
+  "wind_mph": 5.7,
+  "gust_mph": 13.2,
+  "wdir": 351.0
+ },
+ {
+  "time": "2026-12-11T20:40:00Z",
+  "temp_f": 57.7,
+  "dewp_f": 37.0,
+  "humidity_pct": 46.0,
+  "wind_mph": 5.5,
+  "gust_mph": 10.1,
+  "wdir": 15.0
+ },
+ {
+  "time": "2026-12-11T20:45:00Z",
+  "temp_f": 57.8,
+  "dewp_f": 37.2,
+  "humidity_pct": 46.0,
+  "wind_mph": 4.9,
+  "gust_mph": 11.0,
+  "wdir": 358.0
+ },
+ {
+  "time": "2026-12-11T20:50:00Z",
+  "temp_f": 58.0,
+  "dewp_f": 37.3,
+  "humidity_pct": 46.0,
+  "wind_mph": 3.4,
+  "gust_mph": 9.2,
+  "wdir": 12.0
  }
 ]
