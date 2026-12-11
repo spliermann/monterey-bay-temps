@@ -22,10 +22,10 @@
   "name": "Salinas Municipal",
   "temp_c": 10.6,
   "dewp_c": 9.4,
-  "wdir": 20,
-  "wspd_kt": 3,
-  "obs_time": "2026-12-11T08:53:00Z",
-  "raw": "METAR KSNS 110853Z AUTO 02003KT 7SM FEW016 OVC028 11/09 A3018 RMK AO2 SLP228 T01060094 55000",
+  "wdir": 0,
+  "wspd_kt": 0,
+  "obs_time": "2026-12-11T09:03:00Z",
+  "raw": "SPECI KSNS 110903Z AUTO 00000KT 8SM BKN030 11/09 A3018 RMK AO2 T01060094",
   "lat": 36.6635,
   "lon": -121.6093,
   "temp_c_24h": 8.9,
@@ -33,7 +33,7 @@
   "today_high_c": 11.1,
   "today_high_time": "2026-12-11T08:20:00Z",
   "today_low_c": 10.6,
-  "today_low_time": "2026-12-11T08:53:00Z"
+  "today_low_time": "2026-12-11T09:03:00Z"
  },
  {
   "icao": "KWVI",
