@@ -20293,5 +20293,122 @@
   "wind_mph": 0.6,
   "gust_mph": 2.2,
   "wdir": 104.0
+ },
+ {
+  "time": "2026-12-18T03:55:00Z",
+  "temp_f": 55.8,
+  "dewp_f": 47.2,
+  "humidity_pct": 73.0,
+  "wind_mph": 0.8,
+  "gust_mph": 2.0,
+  "wdir": 109.0
+ },
+ {
+  "time": "2026-12-18T04:00:00Z",
+  "temp_f": 55.4,
+  "dewp_f": 47.1,
+  "humidity_pct": 74.0,
+  "wind_mph": 0.2,
+  "gust_mph": 1.6,
+  "wdir": 247.0
+ },
+ {
+  "time": "2026-12-18T04:05:00Z",
+  "temp_f": 54.8,
+  "dewp_f": 47.0,
+  "humidity_pct": 75.0,
+  "wind_mph": 0.3,
+  "gust_mph": 2.0,
+  "wdir": 336.0
+ },
+ {
+  "time": "2026-12-18T04:10:00Z",
+  "temp_f": 54.2,
+  "dewp_f": 47.0,
+  "humidity_pct": 76.0,
+  "wind_mph": 0.0,
+  "gust_mph": 1.8,
+  "wdir": 351.0
+ },
+ {
+  "time": "2026-12-18T04:15:00Z",
+  "temp_f": 53.9,
+  "dewp_f": 46.9,
+  "humidity_pct": 77.0,
+  "wind_mph": 0.2,
+  "gust_mph": 1.3,
+  "wdir": 141.0
+ },
+ {
+  "time": "2026-12-18T04:20:00Z",
+  "temp_f": 53.6,
+  "dewp_f": 46.9,
+  "humidity_pct": 78.0,
+  "wind_mph": 0.0,
+  "gust_mph": 1.3,
+  "wdir": 81.0
+ },
+ {
+  "time": "2026-12-18T04:25:00Z",
+  "temp_f": 52.9,
+  "dewp_f": 46.7,
+  "humidity_pct": 79.0,
+  "wind_mph": 0.2,
+  "gust_mph": 1.6,
+  "wdir": 329.0
+ },
+ {
+  "time": "2026-12-18T04:30:00Z",
+  "temp_f": 52.4,
+  "dewp_f": 46.6,
+  "humidity_pct": 81.0,
+  "wind_mph": 0.2,
+  "gust_mph": 2.2,
+  "wdir": 236.0
+ },
+ {
+  "time": "2026-12-18T04:35:00Z",
+  "temp_f": 52.2,
+  "dewp_f": 46.6,
+  "humidity_pct": 81.0,
+  "wind_mph": 0.2,
+  "gust_mph": 1.8,
+  "wdir": 139.0
+ },
+ {
+  "time": "2026-12-18T04:40:00Z",
+  "temp_f": 51.8,
+  "dewp_f": 46.4,
+  "humidity_pct": 82.0,
+  "wind_mph": 0.0,
+  "gust_mph": 0.0,
+  "wdir": 62.0
+ },
+ {
+  "time": "2026-12-18T04:45:00Z",
+  "temp_f": 51.6,
+  "dewp_f": 46.3,
+  "humidity_pct": 82.0,
+  "wind_mph": 0.2,
+  "gust_mph": 1.3,
+  "wdir": 83.0
+ },
+ {
+  "time": "2026-12-18T04:50:00Z",
+  "temp_f": 51.3,
+  "dewp_f": 46.2,
+  "humidity_pct": 82.0,
+  "wind_mph": 0.0,
+  "gust_mph": 0.0,
+  "wdir": 246.0
+ },
+ {
+  "time": "2026-12-18T04:55:00Z",
+  "temp_f": 51.0,
+  "dewp_f": 46.0,
+  "humidity_pct": 83.0,
+  "wind_mph": 0.0,
+  "gust_mph": 2.2,
+  "wdir": 8.0
  }
 ]
