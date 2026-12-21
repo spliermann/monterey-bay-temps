@@ -19969,5 +19969,113 @@
   "wind_mph": 6.0,
   "gust_mph": 15.0,
   "wdir": 271.0
+ },
+ {
+  "time": "2026-12-21T00:55:00Z",
+  "temp_f": 53.9,
+  "dewp_f": 52.3,
+  "humidity_pct": 94.0,
+  "wind_mph": 3.4,
+  "gust_mph": 13.9,
+  "wdir": 288.0
+ },
+ {
+  "time": "2026-12-21T01:00:00Z",
+  "temp_f": 53.9,
+  "dewp_f": 52.5,
+  "humidity_pct": 95.0,
+  "wind_mph": 5.5,
+  "gust_mph": 10.5,
+  "wdir": 274.0
+ },
+ {
+  "time": "2026-12-21T01:05:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 52.9,
+  "humidity_pct": 96.0,
+  "wind_mph": 3.2,
+  "gust_mph": 9.6,
+  "wdir": 283.0
+ },
+ {
+  "time": "2026-12-21T01:10:00Z",
+  "temp_f": 53.8,
+  "dewp_f": 52.7,
+  "humidity_pct": 96.0,
+  "wind_mph": 3.9,
+  "gust_mph": 13.4,
+  "wdir": 286.0
+ },
+ {
+  "time": "2026-12-21T01:15:00Z",
+  "temp_f": 53.6,
+  "dewp_f": 52.5,
+  "humidity_pct": 96.0,
+  "wind_mph": 2.9,
+  "gust_mph": 8.3,
+  "wdir": 261.0
+ },
+ {
+  "time": "2026-12-21T01:20:00Z",
+  "temp_f": 53.8,
+  "dewp_f": 52.7,
+  "humidity_pct": 96.0,
+  "wind_mph": 4.4,
+  "gust_mph": 11.6,
+  "wdir": 283.0
+ },
+ {
+  "time": "2026-12-21T01:25:00Z",
+  "temp_f": 53.8,
+  "dewp_f": 52.7,
+  "humidity_pct": 96.0,
+  "wind_mph": 2.8,
+  "gust_mph": 8.3,
+  "wdir": 283.0
+ },
+ {
+  "time": "2026-12-21T01:30:00Z",
+  "temp_f": 53.6,
+  "dewp_f": 52.3,
+  "humidity_pct": 95.0,
+  "wind_mph": 6.3,
+  "gust_mph": 17.0,
+  "wdir": 276.0
+ },
+ {
+  "time": "2026-12-21T01:35:00Z",
+  "temp_f": 53.1,
+  "dewp_f": 51.5,
+  "humidity_pct": 94.0,
+  "wind_mph": 6.4,
+  "gust_mph": 16.3,
+  "wdir": 274.0
+ },
+ {
+  "time": "2026-12-21T01:40:00Z",
+  "temp_f": 52.6,
+  "dewp_f": 50.9,
+  "humidity_pct": 94.0,
+  "wind_mph": 5.0,
+  "gust_mph": 13.9,
+  "wdir": 281.0
+ },
+ {
+  "time": "2026-12-21T01:45:00Z",
+  "temp_f": 52.5,
+  "dewp_f": 50.6,
+  "humidity_pct": 93.0,
+  "wind_mph": 4.0,
+  "gust_mph": 13.9,
+  "wdir": 301.0
+ },
+ {
+  "time": "2026-12-21T01:50:00Z",
+  "temp_f": 52.5,
+  "dewp_f": 50.5,
+  "humidity_pct": 93.0,
+  "wind_mph": 3.4,
+  "gust_mph": 8.5,
+  "wdir": 266.0
  }
 ]
