@@ -19321,5 +19321,32 @@
   "wind_mph": 3.5,
   "gust_mph": 9.8,
   "wdir": 31.0
+ },
+ {
+  "time": "2026-12-22T18:55:00Z",
+  "temp_f": 52.7,
+  "dewp_f": 35.9,
+  "humidity_pct": 53.0,
+  "wind_mph": 2.7,
+  "gust_mph": 8.3,
+  "wdir": 7.0
+ },
+ {
+  "time": "2026-12-22T19:00:00Z",
+  "temp_f": 53.0,
+  "dewp_f": 36.2,
+  "humidity_pct": 53.0,
+  "wind_mph": 3.6,
+  "gust_mph": 8.7,
+  "wdir": 11.0
+ },
+ {
+  "time": "2026-12-22T19:05:00Z",
+  "temp_f": 53.0,
+  "dewp_f": 36.0,
+  "humidity_pct": 52.0,
+  "wind_mph": 5.4,
+  "gust_mph": 8.7,
+  "wdir": 19.0
  }
 ]
