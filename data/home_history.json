@@ -19321,5 +19321,113 @@
   "wind_mph": 5.2,
   "gust_mph": 7.8,
   "wdir": 138.0
+ },
+ {
+  "time": "2026-12-24T18:55:00Z",
+  "temp_f": 50.7,
+  "dewp_f": 36.5,
+  "humidity_pct": 58.0,
+  "wind_mph": 5.5,
+  "gust_mph": 11.2,
+  "wdir": 131.0
+ },
+ {
+  "time": "2026-12-24T19:00:00Z",
+  "temp_f": 50.5,
+  "dewp_f": 36.3,
+  "humidity_pct": 58.0,
+  "wind_mph": 5.7,
+  "gust_mph": 9.8,
+  "wdir": 130.0
+ },
+ {
+  "time": "2026-12-24T19:05:00Z",
+  "temp_f": 50.6,
+  "dewp_f": 36.6,
+  "humidity_pct": 59.0,
+  "wind_mph": 4.3,
+  "gust_mph": 8.1,
+  "wdir": 135.0
+ },
+ {
+  "time": "2026-12-24T19:10:00Z",
+  "temp_f": 51.0,
+  "dewp_f": 36.8,
+  "humidity_pct": 58.0,
+  "wind_mph": 5.2,
+  "gust_mph": 8.7,
+  "wdir": 135.0
+ },
+ {
+  "time": "2026-12-24T19:15:00Z",
+  "temp_f": 50.7,
+  "dewp_f": 36.9,
+  "humidity_pct": 59.0,
+  "wind_mph": 4.2,
+  "gust_mph": 10.3,
+  "wdir": 71.0
+ },
+ {
+  "time": "2026-12-24T19:20:00Z",
+  "temp_f": 50.8,
+  "dewp_f": 37.1,
+  "humidity_pct": 59.0,
+  "wind_mph": 3.7,
+  "gust_mph": 7.4,
+  "wdir": 126.0
+ },
+ {
+  "time": "2026-12-24T19:25:00Z",
+  "temp_f": 51.2,
+  "dewp_f": 37.5,
+  "humidity_pct": 59.0,
+  "wind_mph": 5.0,
+  "gust_mph": 8.9,
+  "wdir": 128.0
+ },
+ {
+  "time": "2026-12-24T19:30:00Z",
+  "temp_f": 51.4,
+  "dewp_f": 38.0,
+  "humidity_pct": 60.0,
+  "wind_mph": 3.6,
+  "gust_mph": 9.8,
+  "wdir": 126.0
+ },
+ {
+  "time": "2026-12-24T19:35:00Z",
+  "temp_f": 52.1,
+  "dewp_f": 38.1,
+  "humidity_pct": 59.0,
+  "wind_mph": 3.3,
+  "gust_mph": 9.8,
+  "wdir": 123.0
+ },
+ {
+  "time": "2026-12-24T19:40:00Z",
+  "temp_f": 52.3,
+  "dewp_f": 38.4,
+  "humidity_pct": 59.0,
+  "wind_mph": 6.3,
+  "gust_mph": 11.2,
+  "wdir": 140.0
+ },
+ {
+  "time": "2026-12-24T19:45:00Z",
+  "temp_f": 52.4,
+  "dewp_f": 38.3,
+  "humidity_pct": 58.0,
+  "wind_mph": 3.9,
+  "gust_mph": 8.5,
+  "wdir": 131.0
+ },
+ {
+  "time": "2026-12-24T19:50:00Z",
+  "temp_f": 52.6,
+  "dewp_f": 38.6,
+  "humidity_pct": 59.0,
+  "wind_mph": 3.0,
+  "gust_mph": 8.1,
+  "wdir": 144.0
  }
 ]
