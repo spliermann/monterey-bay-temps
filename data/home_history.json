@@ -19429,5 +19429,113 @@
   "wind_mph": 3.0,
   "gust_mph": 8.1,
   "wdir": 144.0
+ },
+ {
+  "time": "2026-12-24T19:55:00Z",
+  "temp_f": 53.3,
+  "dewp_f": 38.9,
+  "humidity_pct": 58.0,
+  "wind_mph": 4.7,
+  "gust_mph": 9.6,
+  "wdir": 150.0
+ },
+ {
+  "time": "2026-12-24T20:00:00Z",
+  "temp_f": 53.6,
+  "dewp_f": 38.7,
+  "humidity_pct": 57.0,
+  "wind_mph": 4.0,
+  "gust_mph": 9.8,
+  "wdir": 120.0
+ },
+ {
+  "time": "2026-12-24T20:05:00Z",
+  "temp_f": 53.4,
+  "dewp_f": 38.6,
+  "humidity_pct": 57.0,
+  "wind_mph": 6.3,
+  "gust_mph": 10.7,
+  "wdir": 145.0
+ },
+ {
+  "time": "2026-12-24T20:10:00Z",
+  "temp_f": 53.2,
+  "dewp_f": 39.0,
+  "humidity_pct": 58.0,
+  "wind_mph": 4.2,
+  "gust_mph": 10.7,
+  "wdir": 145.0
+ },
+ {
+  "time": "2026-12-24T20:15:00Z",
+  "temp_f": 53.3,
+  "dewp_f": 39.4,
+  "humidity_pct": 59.0,
+  "wind_mph": 4.0,
+  "gust_mph": 10.1,
+  "wdir": 137.0
+ },
+ {
+  "time": "2026-12-24T20:20:00Z",
+  "temp_f": 53.7,
+  "dewp_f": 39.6,
+  "humidity_pct": 59.0,
+  "wind_mph": 4.0,
+  "gust_mph": 7.4,
+  "wdir": 80.0
+ },
+ {
+  "time": "2026-12-24T20:25:00Z",
+  "temp_f": 53.9,
+  "dewp_f": 40.0,
+  "humidity_pct": 59.0,
+  "wind_mph": 4.9,
+  "gust_mph": 8.9,
+  "wdir": 105.0
+ },
+ {
+  "time": "2026-12-24T20:30:00Z",
+  "temp_f": 53.9,
+  "dewp_f": 40.4,
+  "humidity_pct": 60.0,
+  "wind_mph": 3.3,
+  "gust_mph": 7.6,
+  "wdir": 133.0
+ },
+ {
+  "time": "2026-12-24T20:35:00Z",
+  "temp_f": 54.2,
+  "dewp_f": 40.2,
+  "humidity_pct": 59.0,
+  "wind_mph": 4.5,
+  "gust_mph": 8.1,
+  "wdir": 126.0
+ },
+ {
+  "time": "2026-12-24T20:40:00Z",
+  "temp_f": 54.4,
+  "dewp_f": 39.8,
+  "humidity_pct": 58.0,
+  "wind_mph": 4.3,
+  "gust_mph": 8.3,
+  "wdir": 142.0
+ },
+ {
+  "time": "2026-12-24T20:45:00Z",
+  "temp_f": 54.4,
+  "dewp_f": 39.8,
+  "humidity_pct": 58.0,
+  "wind_mph": 2.8,
+  "gust_mph": 6.7,
+  "wdir": 121.0
+ },
+ {
+  "time": "2026-12-24T20:50:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 39.8,
+  "humidity_pct": 58.0,
+  "wind_mph": 2.0,
+  "gust_mph": 6.5,
+  "wdir": 102.0
  }
 ]
