@@ -18349,5 +18349,41 @@
   "wind_mph": 9.1,
   "gust_mph": 17.4,
   "wdir": 237.0
+ },
+ {
+  "time": "2026-12-25T09:55:00Z",
+  "temp_f": 55.3,
+  "dewp_f": 53.9,
+  "humidity_pct": 95.0,
+  "wind_mph": 10.0,
+  "gust_mph": 20.8,
+  "wdir": 244.0
+ },
+ {
+  "time": "2026-12-25T10:00:00Z",
+  "temp_f": 55.2,
+  "dewp_f": 53.9,
+  "humidity_pct": 95.0,
+  "wind_mph": 7.2,
+  "gust_mph": 18.8,
+  "wdir": 255.0
+ },
+ {
+  "time": "2026-12-25T10:05:00Z",
+  "temp_f": 54.6,
+  "dewp_f": 53.5,
+  "humidity_pct": 96.0,
+  "wind_mph": 7.9,
+  "gust_mph": 11.6,
+  "wdir": 229.0
+ },
+ {
+  "time": "2026-12-25T10:10:00Z",
+  "temp_f": 54.1,
+  "dewp_f": 53.0,
+  "humidity_pct": 96.0,
+  "wind_mph": 7.0,
+  "gust_mph": 11.6,
+  "wdir": 253.0
  }
 ]
