@@ -19861,5 +19861,77 @@
   "wind_mph": 7.2,
   "gust_mph": 12.3,
   "wdir": 267.0
+ },
+ {
+  "time": "2026-12-26T23:55:00Z",
+  "temp_f": 54.1,
+  "dewp_f": 53.0,
+  "humidity_pct": 96.0,
+  "wind_mph": 6.4,
+  "gust_mph": 12.1,
+  "wdir": 260.0
+ },
+ {
+  "time": "2026-12-27T00:00:00Z",
+  "temp_f": 54.1,
+  "dewp_f": 53.0,
+  "humidity_pct": 96.0,
+  "wind_mph": 4.5,
+  "gust_mph": 9.8,
+  "wdir": 263.0
+ },
+ {
+  "time": "2026-12-27T00:05:00Z",
+  "temp_f": 54.1,
+  "dewp_f": 53.0,
+  "humidity_pct": 96.0,
+  "wind_mph": 2.6,
+  "gust_mph": 7.2,
+  "wdir": 259.0
+ },
+ {
+  "time": "2026-12-27T00:10:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 52.9,
+  "humidity_pct": 96.0,
+  "wind_mph": 3.8,
+  "gust_mph": 6.7,
+  "wdir": 266.0
+ },
+ {
+  "time": "2026-12-27T00:15:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 52.9,
+  "humidity_pct": 96.0,
+  "wind_mph": 4.1,
+  "gust_mph": 8.3,
+  "wdir": 260.0
+ },
+ {
+  "time": "2026-12-27T00:20:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 52.9,
+  "humidity_pct": 96.0,
+  "wind_mph": 3.9,
+  "gust_mph": 7.8,
+  "wdir": 265.0
+ },
+ {
+  "time": "2026-12-27T00:25:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 52.9,
+  "humidity_pct": 96.0,
+  "wind_mph": 2.6,
+  "gust_mph": 4.5,
+  "wdir": 247.0
+ },
+ {
+  "time": "2026-12-27T00:30:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 52.9,
+  "humidity_pct": 96.0,
+  "wind_mph": 2.1,
+  "gust_mph": 4.7,
+  "wdir": 245.0
  }
 ]
