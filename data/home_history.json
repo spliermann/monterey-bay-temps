@@ -19978,5 +19978,104 @@
   "wind_mph": 0.2,
   "gust_mph": 2.0,
   "wdir": 206.0
+ },
+ {
+  "time": "2026-12-27T01:00:00Z",
+  "temp_f": 53.9,
+  "dewp_f": 52.8,
+  "humidity_pct": 96.0,
+  "wind_mph": 0.0,
+  "gust_mph": 1.1,
+  "wdir": 206.0
+ },
+ {
+  "time": "2026-12-27T01:05:00Z",
+  "temp_f": 53.8,
+  "dewp_f": 52.7,
+  "humidity_pct": 96.0,
+  "wind_mph": 0.0,
+  "gust_mph": 1.1,
+  "wdir": 8.0
+ },
+ {
+  "time": "2026-12-27T01:10:00Z",
+  "temp_f": 53.8,
+  "dewp_f": 52.7,
+  "humidity_pct": 96.0,
+  "wind_mph": 0.0,
+  "gust_mph": 1.1,
+  "wdir": 255.0
+ },
+ {
+  "time": "2026-12-27T01:15:00Z",
+  "temp_f": 53.9,
+  "dewp_f": 52.8,
+  "humidity_pct": 96.0,
+  "wind_mph": 0.0,
+  "gust_mph": 1.6,
+  "wdir": 179.0
+ },
+ {
+  "time": "2026-12-27T01:20:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 53.2,
+  "humidity_pct": 97.0,
+  "wind_mph": 0.4,
+  "gust_mph": 1.8,
+  "wdir": 61.0
+ },
+ {
+  "time": "2026-12-27T01:25:00Z",
+  "temp_f": 54.1,
+  "dewp_f": 53.3,
+  "humidity_pct": 97.0,
+  "wind_mph": 0.0,
+  "gust_mph": 2.0,
+  "wdir": 7.0
+ },
+ {
+  "time": "2026-12-27T01:30:00Z",
+  "temp_f": 54.1,
+  "dewp_f": 53.3,
+  "humidity_pct": 97.0,
+  "wind_mph": 0.6,
+  "gust_mph": 2.0,
+  "wdir": 6.0
+ },
+ {
+  "time": "2026-12-27T01:35:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 53.2,
+  "humidity_pct": 97.0,
+  "wind_mph": 1.5,
+  "gust_mph": 4.0,
+  "wdir": 315.0
+ },
+ {
+  "time": "2026-12-27T01:40:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 53.2,
+  "humidity_pct": 97.0,
+  "wind_mph": 2.1,
+  "gust_mph": 4.0,
+  "wdir": 322.0
+ },
+ {
+  "time": "2026-12-27T01:45:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 53.2,
+  "humidity_pct": 97.0,
+  "wind_mph": 2.4,
+  "gust_mph": 3.8,
+  "wdir": 339.0
+ },
+ {
+  "time": "2026-12-27T01:50:00Z",
+  "temp_f": 54.0,
+  "dewp_f": 53.2,
+  "humidity_pct": 97.0,
+  "wind_mph": 2.3,
+  "gust_mph": 4.5,
+  "wdir": 353.0
  }
 ]
