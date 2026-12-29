@@ -42,15 +42,15 @@
   "dewp_c": 8.3,
   "wdir": 0,
   "wspd_kt": 0,
-  "obs_time": "2026-12-29T07:53:00Z",
-  "raw": "METAR KWVI 290753Z AUTO 00000KT 10SM SCT019 BKN027 09/08 A2983 RMK AO2 RAB26E46 SLP100 P0000 T00890083 401280061",
+  "obs_time": "2026-12-29T08:00:00Z",
+  "raw": "SPECI KWVI 290800Z AUTO 00000KT 10SM FEW019 SCT033 SCT044 09/08 A2982 RMK AO2 T00890083",
   "lat": 36.9394,
   "lon": -121.79,
   "temp_c_24h": 8.3,
   "obs_time_24h": "2026-12-28T07:53:00Z",
-  "today_high_c": null,
-  "today_high_time": null,
-  "today_low_c": null,
-  "today_low_time": null
+  "today_high_c": 8.9,
+  "today_high_time": "2026-12-29T08:00:00Z",
+  "today_low_c": 8.9,
+  "today_low_time": "2026-12-29T08:00:00Z"
  }
 ]
