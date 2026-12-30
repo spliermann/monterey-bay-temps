@@ -19105,5 +19105,113 @@
   "wind_mph": 8.4,
   "gust_mph": 22.1,
   "wdir": 216.0
+ },
+ {
+  "time": "2026-12-30T16:55:00Z",
+  "temp_f": 62.0,
+  "dewp_f": 56.8,
+  "humidity_pct": 83.0,
+  "wind_mph": 10.6,
+  "gust_mph": 22.6,
+  "wdir": 223.0
+ },
+ {
+  "time": "2026-12-30T17:00:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 56.7,
+  "humidity_pct": 83.0,
+  "wind_mph": 13.2,
+  "gust_mph": 26.8,
+  "wdir": 229.0
+ },
+ {
+  "time": "2026-12-30T17:05:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 57.0,
+  "humidity_pct": 83.0,
+  "wind_mph": 11.9,
+  "gust_mph": 23.5,
+  "wdir": 224.0
+ },
+ {
+  "time": "2026-12-30T17:10:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 57.1,
+  "humidity_pct": 84.0,
+  "wind_mph": 16.0,
+  "gust_mph": 23.3,
+  "wdir": 217.0
+ },
+ {
+  "time": "2026-12-30T17:15:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 57.1,
+  "humidity_pct": 84.0,
+  "wind_mph": 12.0,
+  "gust_mph": 24.4,
+  "wdir": 210.0
+ },
+ {
+  "time": "2026-12-30T17:20:00Z",
+  "temp_f": 62.1,
+  "dewp_f": 57.4,
+  "humidity_pct": 85.0,
+  "wind_mph": 12.8,
+  "gust_mph": 27.1,
+  "wdir": 227.0
+ },
+ {
+  "time": "2026-12-30T17:25:00Z",
+  "temp_f": 61.3,
+  "dewp_f": 57.4,
+  "humidity_pct": 87.0,
+  "wind_mph": 17.3,
+  "gust_mph": 27.3,
+  "wdir": 232.0
+ },
+ {
+  "time": "2026-12-30T17:30:00Z",
+  "temp_f": 61.5,
+  "dewp_f": 57.7,
+  "humidity_pct": 87.0,
+  "wind_mph": 13.4,
+  "gust_mph": 27.7,
+  "wdir": 228.0
+ },
+ {
+  "time": "2026-12-30T17:35:00Z",
+  "temp_f": 61.3,
+  "dewp_f": 57.8,
+  "humidity_pct": 88.0,
+  "wind_mph": 12.3,
+  "gust_mph": 21.9,
+  "wdir": 225.0
+ },
+ {
+  "time": "2026-12-30T17:40:00Z",
+  "temp_f": 60.8,
+  "dewp_f": 57.7,
+  "humidity_pct": 90.0,
+  "wind_mph": 14.8,
+  "gust_mph": 23.3,
+  "wdir": 239.0
+ },
+ {
+  "time": "2026-12-30T17:45:00Z",
+  "temp_f": 60.0,
+  "dewp_f": 57.8,
+  "humidity_pct": 92.0,
+  "wind_mph": 13.1,
+  "gust_mph": 29.5,
+  "wdir": 230.0
+ },
+ {
+  "time": "2026-12-30T17:50:00Z",
+  "temp_f": 59.5,
+  "dewp_f": 58.2,
+  "humidity_pct": 95.0,
+  "wind_mph": 17.5,
+  "gust_mph": 30.6,
+  "wdir": 226.0
  }
 ]
