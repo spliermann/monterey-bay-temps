@@ -19861,5 +19861,113 @@
   "wind_mph": 14.2,
   "gust_mph": 24.6,
   "wdir": 200.0
+ },
+ {
+  "time": "2026-12-29T23:55:00Z",
+  "temp_f": 57.0,
+  "dewp_f": 54.0,
+  "humidity_pct": 90.0,
+  "wind_mph": 15.9,
+  "gust_mph": 26.2,
+  "wdir": 200.0
+ },
+ {
+  "time": "2026-12-30T00:00:00Z",
+  "temp_f": 57.1,
+  "dewp_f": 54.3,
+  "humidity_pct": 90.0,
+  "wind_mph": 13.0,
+  "gust_mph": 27.1,
+  "wdir": 198.0
+ },
+ {
+  "time": "2026-12-30T00:05:00Z",
+  "temp_f": 56.9,
+  "dewp_f": 54.0,
+  "humidity_pct": 90.0,
+  "wind_mph": 15.1,
+  "gust_mph": 27.3,
+  "wdir": 201.0
+ },
+ {
+  "time": "2026-12-30T00:10:00Z",
+  "temp_f": 56.9,
+  "dewp_f": 54.2,
+  "humidity_pct": 91.0,
+  "wind_mph": 13.3,
+  "gust_mph": 27.3,
+  "wdir": 197.0
+ },
+ {
+  "time": "2026-12-30T00:15:00Z",
+  "temp_f": 56.6,
+  "dewp_f": 54.5,
+  "humidity_pct": 93.0,
+  "wind_mph": 18.2,
+  "gust_mph": 30.6,
+  "wdir": 192.0
+ },
+ {
+  "time": "2026-12-30T00:20:00Z",
+  "temp_f": 56.7,
+  "dewp_f": 55.0,
+  "humidity_pct": 94.0,
+  "wind_mph": 14.0,
+  "gust_mph": 27.5,
+  "wdir": 195.0
+ },
+ {
+  "time": "2026-12-30T00:25:00Z",
+  "temp_f": 56.9,
+  "dewp_f": 55.4,
+  "humidity_pct": 94.0,
+  "wind_mph": 13.0,
+  "gust_mph": 28.6,
+  "wdir": 200.0
+ },
+ {
+  "time": "2026-12-30T00:30:00Z",
+  "temp_f": 56.8,
+  "dewp_f": 55.1,
+  "humidity_pct": 94.0,
+  "wind_mph": 17.0,
+  "gust_mph": 25.9,
+  "wdir": 202.0
+ },
+ {
+  "time": "2026-12-30T00:35:00Z",
+  "temp_f": 56.8,
+  "dewp_f": 55.3,
+  "humidity_pct": 95.0,
+  "wind_mph": 16.5,
+  "gust_mph": 29.5,
+  "wdir": 197.0
+ },
+ {
+  "time": "2026-12-30T00:40:00Z",
+  "temp_f": 56.8,
+  "dewp_f": 55.2,
+  "humidity_pct": 94.0,
+  "wind_mph": 15.1,
+  "gust_mph": 28.9,
+  "wdir": 195.0
+ },
+ {
+  "time": "2026-12-30T00:45:00Z",
+  "temp_f": 57.0,
+  "dewp_f": 55.1,
+  "humidity_pct": 94.0,
+  "wind_mph": 18.3,
+  "gust_mph": 31.8,
+  "wdir": 194.0
+ },
+ {
+  "time": "2026-12-30T00:50:00Z",
+  "temp_f": 57.1,
+  "dewp_f": 55.0,
+  "humidity_pct": 93.0,
+  "wind_mph": 21.9,
+  "gust_mph": 34.9,
+  "wdir": 195.0
  }
 ]
