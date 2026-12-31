@@ -18457,5 +18457,113 @@
   "wind_mph": 11.6,
   "gust_mph": 24.2,
   "wdir": 230.0
+ },
+ {
+  "time": "2026-12-31T10:55:00Z",
+  "temp_f": 59.4,
+  "dewp_f": 53.9,
+  "humidity_pct": 82.0,
+  "wind_mph": 8.1,
+  "gust_mph": 16.6,
+  "wdir": 223.0
+ },
+ {
+  "time": "2026-12-31T11:00:00Z",
+  "temp_f": 59.1,
+  "dewp_f": 53.0,
+  "humidity_pct": 80.0,
+  "wind_mph": 8.4,
+  "gust_mph": 21.9,
+  "wdir": 235.0
+ },
+ {
+  "time": "2026-12-31T11:05:00Z",
+  "temp_f": 59.0,
+  "dewp_f": 52.5,
+  "humidity_pct": 79.0,
+  "wind_mph": 12.1,
+  "gust_mph": 18.6,
+  "wdir": 226.0
+ },
+ {
+  "time": "2026-12-31T11:10:00Z",
+  "temp_f": 59.2,
+  "dewp_f": 52.7,
+  "humidity_pct": 79.0,
+  "wind_mph": 13.3,
+  "gust_mph": 23.3,
+  "wdir": 230.0
+ },
+ {
+  "time": "2026-12-31T11:15:00Z",
+  "temp_f": 59.1,
+  "dewp_f": 52.2,
+  "humidity_pct": 78.0,
+  "wind_mph": 10.2,
+  "gust_mph": 20.1,
+  "wdir": 227.0
+ },
+ {
+  "time": "2026-12-31T11:20:00Z",
+  "temp_f": 59.0,
+  "dewp_f": 52.5,
+  "humidity_pct": 79.0,
+  "wind_mph": 9.3,
+  "gust_mph": 18.8,
+  "wdir": 229.0
+ },
+ {
+  "time": "2026-12-31T11:25:00Z",
+  "temp_f": 58.6,
+  "dewp_f": 52.6,
+  "humidity_pct": 81.0,
+  "wind_mph": 10.2,
+  "gust_mph": 20.4,
+  "wdir": 228.0
+ },
+ {
+  "time": "2026-12-31T11:30:00Z",
+  "temp_f": 58.3,
+  "dewp_f": 52.7,
+  "humidity_pct": 82.0,
+  "wind_mph": 9.1,
+  "gust_mph": 20.4,
+  "wdir": 226.0
+ },
+ {
+  "time": "2026-12-31T11:35:00Z",
+  "temp_f": 58.3,
+  "dewp_f": 53.2,
+  "humidity_pct": 83.0,
+  "wind_mph": 9.7,
+  "gust_mph": 20.4,
+  "wdir": 229.0
+ },
+ {
+  "time": "2026-12-31T11:40:00Z",
+  "temp_f": 58.0,
+  "dewp_f": 53.4,
+  "humidity_pct": 85.0,
+  "wind_mph": 9.2,
+  "gust_mph": 19.2,
+  "wdir": 237.0
+ },
+ {
+  "time": "2026-12-31T11:45:00Z",
+  "temp_f": 56.9,
+  "dewp_f": 52.9,
+  "humidity_pct": 87.0,
+  "wind_mph": 4.2,
+  "gust_mph": 19.0,
+  "wdir": 261.0
+ },
+ {
+  "time": "2026-12-31T11:50:00Z",
+  "temp_f": 54.9,
+  "dewp_f": 52.3,
+  "humidity_pct": 91.0,
+  "wind_mph": 4.7,
+  "gust_mph": 10.7,
+  "wdir": 265.0
  }
 ]
