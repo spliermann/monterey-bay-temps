@@ -20293,5 +20293,113 @@
   "wind_mph": 5.1,
   "gust_mph": 9.4,
   "wdir": 230.0
+ },
+ {
+  "time": "2026-12-31T03:55:00Z",
+  "temp_f": 57.7,
+  "dewp_f": 49.0,
+  "humidity_pct": 73.0,
+  "wind_mph": 4.0,
+  "gust_mph": 7.6,
+  "wdir": 233.0
+ },
+ {
+  "time": "2026-12-31T04:00:00Z",
+  "temp_f": 57.7,
+  "dewp_f": 48.8,
+  "humidity_pct": 72.0,
+  "wind_mph": 3.5,
+  "gust_mph": 11.2,
+  "wdir": 213.0
+ },
+ {
+  "time": "2026-12-31T04:05:00Z",
+  "temp_f": 57.8,
+  "dewp_f": 49.2,
+  "humidity_pct": 73.0,
+  "wind_mph": 6.8,
+  "gust_mph": 11.0,
+  "wdir": 227.0
+ },
+ {
+  "time": "2026-12-31T04:10:00Z",
+  "temp_f": 58.1,
+  "dewp_f": 49.0,
+  "humidity_pct": 72.0,
+  "wind_mph": 3.7,
+  "gust_mph": 10.1,
+  "wdir": 233.0
+ },
+ {
+  "time": "2026-12-31T04:15:00Z",
+  "temp_f": 58.1,
+  "dewp_f": 49.1,
+  "humidity_pct": 72.0,
+  "wind_mph": 4.0,
+  "gust_mph": 10.3,
+  "wdir": 228.0
+ },
+ {
+  "time": "2026-12-31T04:20:00Z",
+  "temp_f": 58.1,
+  "dewp_f": 50.2,
+  "humidity_pct": 75.0,
+  "wind_mph": 4.1,
+  "gust_mph": 7.8,
+  "wdir": 223.0
+ },
+ {
+  "time": "2026-12-31T04:25:00Z",
+  "temp_f": 58.1,
+  "dewp_f": 50.6,
+  "humidity_pct": 76.0,
+  "wind_mph": 3.5,
+  "gust_mph": 11.9,
+  "wdir": 225.0
+ },
+ {
+  "time": "2026-12-31T04:30:00Z",
+  "temp_f": 58.0,
+  "dewp_f": 50.7,
+  "humidity_pct": 77.0,
+  "wind_mph": 4.9,
+  "gust_mph": 8.1,
+  "wdir": 230.0
+ },
+ {
+  "time": "2026-12-31T04:35:00Z",
+  "temp_f": 57.9,
+  "dewp_f": 50.6,
+  "humidity_pct": 77.0,
+  "wind_mph": 4.6,
+  "gust_mph": 11.9,
+  "wdir": 242.0
+ },
+ {
+  "time": "2026-12-31T04:40:00Z",
+  "temp_f": 58.1,
+  "dewp_f": 50.7,
+  "humidity_pct": 76.0,
+  "wind_mph": 5.5,
+  "gust_mph": 10.7,
+  "wdir": 227.0
+ },
+ {
+  "time": "2026-12-31T04:45:00Z",
+  "temp_f": 58.3,
+  "dewp_f": 50.5,
+  "humidity_pct": 75.0,
+  "wind_mph": 6.4,
+  "gust_mph": 14.5,
+  "wdir": 229.0
+ },
+ {
+  "time": "2026-12-31T04:50:00Z",
+  "temp_f": 58.3,
+  "dewp_f": 50.8,
+  "humidity_pct": 76.0,
+  "wind_mph": 5.7,
+  "gust_mph": 13.9,
+  "wdir": 232.0
  }
 ]
