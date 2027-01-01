@@ -20,19 +20,19 @@
  {
   "icao": "KSNS",
   "name": "Salinas Municipal",
-  "temp_c": 10,
-  "dewp_c": 9.4,
-  "wdir": 280,
+  "temp_c": 9.4,
+  "dewp_c": 8.9,
+  "wdir": 320,
   "wspd_kt": 5,
-  "obs_time": "2027-01-01T13:53:00Z",
-  "raw": "METAR KSNS 011353Z AUTO 28005KT 3SM BKN005 OVC040 10/09 A2953 RMK AO2 SLP008 T01000094 $",
+  "obs_time": "2027-01-01T14:53:00Z",
+  "raw": "METAR KSNS 011453Z 32005KT 7SM OVC005 09/09 A2950 RMK AO2 SLP999 6//// T00940089 58019 $",
   "lat": 36.6635,
   "lon": -121.6093,
-  "temp_c_24h": 11.1,
-  "obs_time_24h": "2026-12-31T13:53:00Z",
+  "temp_c_24h": 11.7,
+  "obs_time_24h": "2026-12-31T14:53:00Z",
   "today_high_c": 11.1,
   "today_high_time": "2027-01-01T10:53:00Z",
-  "today_low_c": 10.0,
-  "today_low_time": "2027-01-01T13:53:00Z"
+  "today_low_c": 9.4,
+  "today_low_time": "2027-01-01T14:53:00Z"
  }
 ]
