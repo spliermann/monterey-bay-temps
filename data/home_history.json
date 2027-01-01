@@ -18133,5 +18133,23 @@
   "wind_mph": 2.5,
   "gust_mph": 4.5,
   "wdir": 41.0
+ },
+ {
+  "time": "2027-01-01T07:55:00Z",
+  "temp_f": 49.0,
+  "dewp_f": 47.4,
+  "humidity_pct": 94.0,
+  "wind_mph": 3.0,
+  "gust_mph": 6.0,
+  "wdir": 60.0
+ },
+ {
+  "time": "2027-01-01T08:00:00Z",
+  "temp_f": 49.0,
+  "dewp_f": 47.4,
+  "humidity_pct": 94.0,
+  "wind_mph": 2.0,
+  "gust_mph": 5.4,
+  "wdir": 50.0
  }
 ]
